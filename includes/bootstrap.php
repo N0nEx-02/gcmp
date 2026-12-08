@@ -51,7 +51,7 @@ function gc_page_start(string $title): void
     $safeTitle = gc_h($title);
     $username = $user === null ? '' : gc_h($user['username']);
     $navAccount = $user === null
-        ? '<a href="' . GC_LOGIN_URL . '">Log in</a><a class="button" href="' . GC_REGISTER_URL . '">Join</a>'
+        ? '<a href="' . GC_LOGIN_URL . '" target="_blank" rel="noopener noreferrer">Log in</a><a class="button" href="' . GC_REGISTER_URL . '" target="_blank" rel="noopener noreferrer">Join</a>'
         : '<a href="creator.php?username=' . rawurlencode($user['username']) . '">Profile</a><a href="dashboard.php">' . $username . '\'s studio</a>' .
           ($user['role'] === 'admin' ? '<a href="admin.php">Moderation</a>' : '') .
           '<form class="nav-logout" method="post" data-api-form="logout" data-redirect="index.html"><button type="submit">Log out</button></form>';

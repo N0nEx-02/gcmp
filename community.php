@@ -13,7 +13,7 @@ gc_page_start('Community');
   <section class="panel stack">
     <h2 class="section-title">Join the conversation</h2>
     <p>Sign in with your GameCreators account to start a discussion or reply.</p>
-    <div class="form-actions"><a class="primary-button" href="<?= GC_LOGIN_URL ?>">Log in</a><a class="text-link" href="<?= GC_REGISTER_URL ?>">Create an account</a></div>
+    <div class="form-actions"><a class="primary-button" href="<?= GC_LOGIN_URL ?>" target="_blank" rel="noopener noreferrer">Log in</a><a class="text-link" href="<?= GC_REGISTER_URL ?>" target="_blank" rel="noopener noreferrer">Create an account</a></div>
   </section>
 <?php else: ?>
   <form class="panel form-grid" data-api-form="forum-thread-create" data-refresh="true">

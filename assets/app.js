@@ -299,6 +299,8 @@ async function loadForumThread() {
       const login = document.createElement("a");
       login.className = "primary-button";
       login.href = gameCreatorsLoginUrl;
+      login.target = "_blank";
+      login.rel = "noopener noreferrer";
       login.textContent = "Log in to reply";
       panel.append(login);
       page.append(panel);
@@ -409,10 +411,14 @@ async function loadGameDetails() {
       const signIn = document.createElement("a");
       signIn.className = "primary-button";
       signIn.href = gameCreatorsLoginUrl;
+      signIn.target = "_blank";
+      signIn.rel = "noopener noreferrer";
       signIn.textContent = "Log in";
       const signUp = document.createElement("a");
       signUp.className = "text-link";
       signUp.href = gameCreatorsRegisterUrl;
+      signUp.target = "_blank";
+      signUp.rel = "noopener noreferrer";
       signUp.textContent = "Create an account";
       signInPanel.append(signIn, signUp);
       detail.lastElementChild.append(signInPanel);
@@ -604,6 +610,8 @@ async function loadCreator() {
       const signUp = document.createElement("a");
       signUp.className = "primary-button";
       signUp.href = gameCreatorsRegisterUrl;
+      signUp.target = "_blank";
+      signUp.rel = "noopener noreferrer";
       signUp.textContent = "Join to follow this creator";
       profileLinks.append(signUp);
     }
