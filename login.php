@@ -12,6 +12,6 @@ gc_page_start('Log in');
     <div class="form-actions"><button class="primary-button" type="submit">Log in</button></div>
     <p class="form-message" role="status" aria-live="polite"></p>
   </form>
-  <p>New here? <a class="text-link" href="register.php">Create an account</a></p>
+  <p>New here? <a class="text-link" href="<?= GC_REGISTER_URL ?>">Create an account</a></p>
 </section>
 <?php gc_page_end(); ?>

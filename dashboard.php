@@ -2,7 +2,7 @@
 declare(strict_types=1);
 require_once __DIR__ . '/includes/bootstrap.php';
 if (gc_current_user() === null) {
-    header('Location: login.php');
+    header('Location: ' . GC_LOGIN_URL);
     exit;
 }
 gc_page_start('Your studio');

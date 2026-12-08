@@ -1,6 +1,9 @@
 <?php
 declare(strict_types=1);
 
+const GC_LOGIN_URL = 'https://vmt.tail7e5fd1.ts.net/gcmp/login.php';
+const GC_REGISTER_URL = 'https://vmt.tail7e5fd1.ts.net/gcmp/register.php';
+
 $isHttps = isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off';
 ini_set('session.use_strict_mode', '1');
 session_name('gamecreators_session');
@@ -48,7 +51,7 @@ function gc_page_start(string $title): void
     $safeTitle = gc_h($title);
     $username = $user === null ? '' : gc_h($user['username']);
     $navAccount = $user === null
-        ? '<a href="login.php">Log in</a><a class="button" href="register.php">Join</a>'
+        ? '<a href="' . GC_LOGIN_URL . '">Log in</a><a class="button" href="' . GC_REGISTER_URL . '">Join</a>'
         : '<a href="creator.php?username=' . rawurlencode($user['username']) . '">Profile</a><a href="dashboard.php">' . $username . '\'s studio</a>' .
           ($user['role'] === 'admin' ? '<a href="admin.php">Moderation</a>' : '') .
           '<form class="nav-logout" method="post" data-api-form="logout" data-redirect="index.html"><button type="submit">Log out</button></form>';

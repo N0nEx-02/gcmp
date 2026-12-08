@@ -1,5 +1,7 @@
 "use strict";
 
+const gameCreatorsLoginUrl = "https://vmt.tail7e5fd1.ts.net/gcmp/login.php";
+const gameCreatorsRegisterUrl = "https://vmt.tail7e5fd1.ts.net/gcmp/register.php";
 const csrfToken = document.querySelector('meta[name="csrf-token"]')?.content ?? "";
 
 async function apiRequest(action, options = {}) {
@@ -296,7 +298,7 @@ async function loadForumThread() {
       panel.append(makeElement("h2", "section-title", "Join the conversation"));
       const login = document.createElement("a");
       login.className = "primary-button";
-      login.href = "login.php";
+      login.href = gameCreatorsLoginUrl;
       login.textContent = "Log in to reply";
       panel.append(login);
       page.append(panel);
@@ -406,11 +408,11 @@ async function loadGameDetails() {
       signInPanel.append(makeElement("p", "", "Sign in to save this game, leave a review, or join the discussion."));
       const signIn = document.createElement("a");
       signIn.className = "primary-button";
-      signIn.href = "login.php";
+      signIn.href = gameCreatorsLoginUrl;
       signIn.textContent = "Log in";
       const signUp = document.createElement("a");
       signUp.className = "text-link";
-      signUp.href = "register.php";
+      signUp.href = gameCreatorsRegisterUrl;
       signUp.textContent = "Create an account";
       signInPanel.append(signIn, signUp);
       detail.lastElementChild.append(signInPanel);
@@ -601,7 +603,7 @@ async function loadCreator() {
     } else if (!result.viewer) {
       const signUp = document.createElement("a");
       signUp.className = "primary-button";
-      signUp.href = "register.php";
+      signUp.href = gameCreatorsRegisterUrl;
       signUp.textContent = "Join to follow this creator";
       profileLinks.append(signUp);
     }

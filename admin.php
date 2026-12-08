@@ -3,7 +3,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/includes/bootstrap.php';
 $user = gc_current_user();
 if ($user === null) {
-    header('Location: login.php');
+    header('Location: ' . GC_LOGIN_URL);
     exit;
 }
 if ($user['role'] !== 'admin') {

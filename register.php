@@ -13,6 +13,6 @@ gc_page_start('Create account');
     <div class="form-actions"><button class="primary-button" type="submit">Create account</button></div>
     <p class="form-message" role="status" aria-live="polite"></p>
   </form>
-  <p>Already have an account? <a class="text-link" href="login.php">Log in</a></p>
+  <p>Already have an account? <a class="text-link" href="<?= GC_LOGIN_URL ?>">Log in</a></p>
 </section>
 <?php gc_page_end(); ?>
